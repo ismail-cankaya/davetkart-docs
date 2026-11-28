@@ -26,7 +26,7 @@ Faz 27–29'un (v2.1) ikinci fazı. Plan: [`../faz-27/FAZ-27-PLAN.md`](../faz-27
 |---|---|
 | 28.6 | `npm run check` çıkış 0 · e2e `text-editor.spec.ts` 6/6 (geliştirme sunucusu, yerel backend) |
 
-Koşmadı: `flows.ts`, `editor-flush`, `paywall-after-publish` güncellendi ama koşulmadı (backend + PowerShell ister).
+Sonra koştu: tam e2e takımı 17/17, 29.5'te (yerel backend, bash eşdeğeri; [`faz-29`](../faz-29/README.md)).
 
 ## Not
 

@@ -2,6 +2,10 @@
 
 Bu deponun kendi değişiklikleri. En yeni üstte.
 
+## 2026-11-28 — Faz 29.5 kapanış: tam e2e 17/17 (`claude/cool-hamilton-q2dnft`)
+
+- [`phases/faz-29/README.md`](phases/faz-29/README.md): 29.5 satırı (fe `09d8d58`), e2e'nin bulduğu erişilebilirlik hataları ve düzeltmeleri, misafir paketi ölçümü ve seçenekler; `faz-27`, `faz-28` ve `phases/README.md` "koşmadı" notları.
+
 ## 2026-11-28 — Faz 27–29 (v2.1) kodlandı (`claude/cool-hamilton-q2dnft`)
 
 - [`phases/faz-27/README.md`](phases/faz-27/README.md) takip (27.1–27.4) ve kapılar; yeni [`phases/faz-28/`](phases/faz-28/README.md) ve [`phases/faz-29/`](phases/faz-29/README.md); `phases/README.md` Faz 27–29 satırları.

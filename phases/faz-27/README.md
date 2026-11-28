@@ -40,4 +40,4 @@ Durum değerleri: `bekliyor` · `commit'lendi` · `birleşti` (İsmail, `main`'e
 | 27.3 backend | `composer check` 1409/1409 |
 | Elle (yerel backend + Vite) | Yayındaki davetiyede stüdyo kaydı misafiri değiştirmedi; "Değişiklikleri yayınla" uyguladı |
 
-Koşmadı: tam e2e takımı (backend + PowerShell ister), sunucu adımları.
+Tam e2e takımı 29.5'te koştu: 17/17 ([`faz-29`](../faz-29/README.md)). Koşmadı: sunucu adımları.
