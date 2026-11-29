@@ -6,6 +6,7 @@ Bu deponun kendi değişiklikleri. En yeni üstte.
 
 - Dal `claude/cool-hamilton-q2dnft`'ten (Faz 27–29 kayıtları).
 - Yeni [`phases/faz-30/`](phases/faz-30/README.md): [`FAZ-30-ANALIZ.md`](phases/faz-30/FAZ-30-ANALIZ.md) (F30-01 eksik paket + QR hata sınırı, F30-02 QR adresi, F30-03 telefonda tuval titremesi: Galaxy A34'te ölçülen kaydırma çubuğu–ölçü döngüsü, ek gözlemler G1–G3) ve takip (30.1–30.4); `phases/README.md` satırları.
+- Kapılar: `npm run e2e` 17/17 (Windows), 381 şablon 6 px kaydırma çubuğuyla sabit; `faz-30/README.md`.
 - Kararlar K277 (telefonda aç bağlantısı sayfanın adresine) ve K278 (`predev` bağımlılık denetimi, onay bekliyor): yeni [`EK-FAZ-30`](decisions/addenda/PHP-LARAVEL-SETUP-EK-FAZ-30.md), [`DECISION-INDEX.md`](decisions/DECISION-INDEX.md) (sıradaki K279, ⚠️ numara notu), `decisions/README.md` satırı.
 
 ## 2026-11-28 — Faz 29.5 kapanış: tam e2e 17/17 (`claude/cool-hamilton-q2dnft`)

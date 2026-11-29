@@ -32,8 +32,8 @@ Faz 27–29 (v2.1) sonrası İsmail'in bildirdiği hatalar. Analiz, kanıt ve k�
 | Masaüstü gerileme (6 px çubuk, 1440×900 ve 800×600) | telefon/tablet/bilgisayar, yakınlaştırma, sığdır: her adım tek durum, 0 kayma |
 | Arayüz, e2e backend (dev DB'ye dokunmadan) | "Telefonda aç" QR + kopyala; yayın; panel "Paylaş" QR. `192.168.1.29`'da bağlantı o adrese taşındı ve açıldı, `localhost`'ta not göründü; sayfa hatası 0 |
 | 381 şablon, iPhone 13 (düzeltmeden önce) | 381/381 sabit (emülasyon döngüyü göstermiyor; kanıt için §F30-03) |
-| 381 şablon, 6 px çubuk + sarsıntı (düzeltmeden sonra) | _sürüyor_ |
-| `npm run e2e` (Windows, PowerShell `backend.ps1`) | _sürüyor_ |
+| 381 şablon, 6 px çubuk + sarsıntı (düzeltmeden sonra) | 381/381 sabit: boşta, kaydırırken ve sonra 0 `ResizeObserver` çağrısı, 0 kayma, hepsi 384×550 |
+| `npm run e2e` (Windows, PowerShell `backend.ps1`) | **17/17** (4,9 dk): yayın, ana sayfa, stüdyo 6/6, axe 17 sayfa, yayın sonrası. `npm run e2e`'nin Windows'taki ilk koşusu (Faz 29'da koşmadı) |
 
 Koşmadı: oturumlu `/studio/:id` gerçek telefonda (telefonda oturum yok); gerçek telefonla QR okutma; backend kapıları
 (backend değişmedi).

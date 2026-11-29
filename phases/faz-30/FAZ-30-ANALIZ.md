@@ -129,8 +129,8 @@ okunur (hesaplanmış stil, sonra `ResizeObserver.contentRect`) ve aşağı yuva
 `docs/rehber/src/components/studio/canvas/DeviceCanvas.md` §"Ölçüm ve kaydırma çubuğu döngüsü".
 
 **Gerileme sınaması:** masaüstü 1440×900 ve 800×600 (6 px çubuk), telefon / tablet / bilgisayar, yakınlaştırma
-%90–%100 ve %50–%67, sığdır: her adım tek durumda oturuyor, kayma 0. 381 şablon, 6 px çubuk + sarsıntı: README
-§Kapılar.
+%90–%100 ve %50–%67, sığdır: her adım tek durumda oturuyor, kayma 0. 381 şablon, 6 px çubuk + sarsıntı: 381/381
+sabit. `npm run e2e` 17/17 (stüdyo 6/6).
 
 **Kalan risk:** Oturumlu `/studio/:id` telefonda ayrıca ölçülmedi (telefonda oturum yok). Aynı bileşen ve aynı kip
 olduğu için düzeltme orayı da kapsar; İsmail'in elle bakması README'de.
