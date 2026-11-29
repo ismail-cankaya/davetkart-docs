@@ -10,7 +10,7 @@
 > **Faz 19 paralel hatları (19.90, 24 Kasım):** K182 ve hat kararları `phases/faz-19/kayit/`'tan buraya işlendi;
 > bekleyen aralık kaldırıldı (K253). K193–K219 (Hat A) ve K238–K249 (Hat B) ayrılmıştı, kullanılmadı; K233–K237 Hat B'nin ortak düzeltmesinde.
 
-**Sıradaki boş numara: K277** · Faz 24–29 aralığı K300–K329 **doldu** (K318–K329 Faz 27–29)
+**Sıradaki boş numara: K279** · Faz 24–29 aralığı K300–K329 **doldu** (K318–K329 Faz 27–29)
 
 | K# | Başlık | Faz | Durum | Kaynak |
 |---|---|---|---|---|
@@ -252,6 +252,8 @@
 | **K274** | `SEC-18`: token `localStorage` → `httpOnly` çerez **planlandı** (Sanctum SPA çerez kimliği, CSRF, K11 `{user}`, geçişte iki yol); ön koşul K175 CSP zorlaması; uygulama ayrı faz | Faz 21.13 (27 Kas) | planlandı · varsayılan (İsmail cevaplamadı) | [`addenda/PHP-LARAVEL-SETUP-EK-FAZ-21.md` §A](addenda/PHP-LARAVEL-SETUP-EK-FAZ-21.md#2113--sec-18-token-localstorageda-httponly-çerez--yalnızca-plan) |
 | **K275** | Frontend `.gitattributes`: `* text=auto eol=lf` + ikili kalıplar; indeks zaten LF (renormalize 0 dosya), çalışma ağacı dokunulmadı (LF'ye çevirme isteğe bağlı) | Faz 21.18 (27 Kas) | geçerli · varsayılan (İsmail cevaplamadı) | [`addenda/PHP-LARAVEL-SETUP-EK-FAZ-21.md` §A](addenda/PHP-LARAVEL-SETUP-EK-FAZ-21.md#2118--arc-07-frontendde-gitattributes-yok) |
 | **K276** | E-posta doğrulaması checkout ve yayını beklemez (`VerifiedEmailGuard` ve `403 EMAIL_NOT_VERIFIED` kalktı, katalog 28 → 27); ilk yayın indirimi doğrulama istemeye devam eder; panelde "hesap erişimini kaybetmemek için doğrula" hatırlatma bandı. K191'in checkout/yayın maddelerini geçersiz kılar | Faz 22.1 (27 Kas) | geçerli · İsmail'in kararı | [`addenda/PHP-LARAVEL-SETUP-EK-FAZ-22.md` §A](addenda/PHP-LARAVEL-SETUP-EK-FAZ-22.md#221--e-posta-doğrulaması-satın-almayı-engellemez) |
+| **K277** | "Telefonda aç" bağlantısı sayfanın açıldığı adrese taşınır (imza göreli); `localhost`'ta "QR yalnızca bu bilgisayarda" notu | Faz 30.2 (29 Kas) | geçerli · İsmail'in kararı | [`addenda/PHP-LARAVEL-SETUP-EK-FAZ-30.md`](addenda/PHP-LARAVEL-SETUP-EK-FAZ-30.md) |
+| **K278** | `npm run dev` öncesi `check-deps`: doğrudan bağımlılıklar kilitle uyuşmazsa Vite başlamaz | Faz 30.4 (29 Kas) | geçerli · İsmail'in onayı bekliyor | [`addenda/PHP-LARAVEL-SETUP-EK-FAZ-30.md`](addenda/PHP-LARAVEL-SETUP-EK-FAZ-30.md) |
 | **K300** | Tasarım kilitli, metin serbest: editör metin ve bölüm düzenler; font/renk/yerleşim yok | Faz 24 (28 Kas) | geçerli | [`addenda/PHP-LARAVEL-SETUP-EK-FAZ-24.md`](addenda/PHP-LARAVEL-SETUP-EK-FAZ-24.md) |
 | **K301** | Sabit metinler anahtarla; düzenlenebilir anahtar sözleşmesi `text-slots.json` frontend'de üretilir, backend'e aynen kopyalanır | Faz 24.3 (28 Kas) | geçerli | [`addenda/PHP-LARAVEL-SETUP-EK-FAZ-24.md`](addenda/PHP-LARAVEL-SETUP-EK-FAZ-24.md) |
 | **K302** | Çok dilli altyapı yalnızca `tr`: `tr.json` varsayılanları, `invitations.locale`; davetiye dili arayüzden bağımsız; diğer diller v2.1 | Faz 24 (28 Kas) | geçerli | [`addenda/PHP-LARAVEL-SETUP-EK-FAZ-24.md`](addenda/PHP-LARAVEL-SETUP-EK-FAZ-24.md) |
@@ -290,6 +292,7 @@
   ayrılmış aralığından alındı (Hat A K260+'ı eşzamanlı kullanırken çakışmasın diye). Başka eksik yok (`--check` denetler).
 - Çakışma: backend `docs/07` §8'deki ikinci **K18** (Pest/PHPUnit) orada **K24** olarak düzeltilmiş (`docs/07:958`). Bu depoda çakışma yok.
 - **K300–K329 Faz 24–26'ya ayrıldı** (28 Kasım 2026, İsmail: "çakışma olmasın"): K300–K317 kullanıldı; K318–K329 Faz 27–29'a verildi (28 Kasım 2026, v2.1), aralık doldu. Sıradan numaralama (K277…) Faz 22/23 için sürer; K278–K299 sırayla dolar.
+- ⚠️ **K277–K278 Faz 30'a verildi** (29 Kasım 2026): yerel ve uzak bütün dallarda K277–K299 boştu. Faz 22/23 sıradaki boş numaradan (K279) sürer; başka bir dalda K277/K278 kullanıldıysa numara İsmail'in.
 - K94, Faz 10 planında Shopier için ayrıldı, Faz 12'de tanımlandı; bu yüzden sıra dışı görünür.
 - Ana dosyaya (`context/PHP-LARAVEL-SETUP.md` §7) işlenmiş olanlar yalnızca K1–K48 ve K64–K71. Geri kalanı kaynak sütunundaki ek dosyalarda bekliyor.
 - Backend `claude/` klasörünün kaynakları (EK-FAZ-5…9, `FAZ-10-PLANI.md`) 2026-11-22'de bu depoya taşındı (`ARC-05`, [`_restructure/2026-11-backend-claude-map.md`](../_restructure/2026-11-backend-claude-map.md)). K128–K145'in kaynağı backend `docs/rehber/fazlar/` dosyaları; yol düz metindir.

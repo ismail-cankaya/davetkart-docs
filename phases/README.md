@@ -30,6 +30,7 @@ Durum sütunu backend `docs/rehber/fazlar/README.md`'den alındı (orada yazan t
 | 27 | v2.1 altyapı (Faz 27–29: Önizleme ve Tasarım Stüdyosu): `iframe` cihaz tuvali, tıkla-düzenle (isim/başlık/mekân dahil; DOM eşlemesi), yayındaki davetiye için taslak katmanı. K318–K329 | ✅ kod 28 Kasım 2026 · `npm run check` 0, `composer check` 1409/1409 · birleştirme bekliyor | frontend/backend `faz-27-v2.1-studio` (`faz-26-v2.0-texts`'ten) · docs `claude/cool-hamilton-q2dnft` | [`faz-27/`](faz-27/README.md) | backend `docs/rehber/fazlar/FAZ-27.md` |
 | 28 | v2.1 Tasarım Stüdyosu: `/studio/:id?`, solda menü, ortada cihaz tuvali (telefon/tablet/bilgisayar, tam ekran), sağda ayrıntı paneli, misafir gözüyle, hazırlık listesi, taşma uyarısı; eski editör kalktı | ✅ kod 28 Kasım 2026 · `npm run check` 0, e2e `text-editor` 6/6 (geliştirme sunucusu) · birleştirme bekliyor | frontend `faz-28-v2.1-studio-ui` (`faz-27-v2.1-studio`'dan) | [`faz-28/`](faz-28/README.md) | — |
 | 29 | v2.1 önizleme ve paylaşım: panel kartları (Görüntüle yeşil, Paylaş, Önizleme, Düzenle), hızlı önizleme `/dashboard/preview/:id`, paylaş penceresi + QR, "telefonda aç" imzalı bağlantı | ✅ kod 28 Kasım 2026 · `npm run check` 0, `composer check` 1415/1415, tam e2e 17/17 (yerel, bash eşdeğeri) · ⚠️ misafir paketi bütçenin 24 bayt altında · birleştirme bekliyor | frontend/backend `faz-29-v2.1-share` | [`faz-29/`](faz-29/README.md) | backend `docs/rehber/fazlar/FAZ-27.md` |
+| 30 | v2.1 hata düzeltmeleri: Paylaş / "Telefonda aç" QR hatası (eksik paket + hata sınırı), QR adresi telefondan açılsın (K277), telefonda stüdyo tuvali titremesi (kaydırma çubuğu–ölçü döngüsü), `predev` bağımlılık denetimi (K278) | 🔄 sürüyor (29–30 Kasım 2026) · 30.1–30.4 commit'lendi · `npm run check` 0 · gerçek telefonda doğrulandı | frontend `faz-30-v2.1-fixes` (`faz-29-v2.1-share`'den) · docs `docs/2026-11-29-faz-30-bug-fixes` | [`faz-30/`](faz-30/README.md) | — |
 
 ## Klasörler
 
@@ -54,6 +55,7 @@ Durum sütunu backend `docs/rehber/fazlar/README.md`'den alındı (orada yazan t
 | [`faz-27/`](faz-27/) | `FAZ-27-PLAN.md` (v2.1 Önizleme ve Tasarım Stüdyosu; Faz 27–29'un ortak planı), takip tablosu (`README.md`) | Kod tamam · birleştirme bekliyor |
 | [`faz-28/`](faz-28/) | Takip tablosu (`README.md`): Tasarım Stüdyosu arayüzü | Kod tamam · birleştirme bekliyor |
 | [`faz-29/`](faz-29/) | Takip tablosu (`README.md`): önizleme, paylaşım, "telefonda aç" | Kod tamam · birleştirme bekliyor |
+| [`faz-30/`](faz-30/) | `FAZ-30-ANALIZ.md` (bildirilen hataların kök neden analizi, kanıt, yöntem), takip tablosu (`README.md`) | Sürüyor |
 | [`frontend-catch-up/`](frontend-catch-up/) | `FRONTEND-YAKALAMA-PLANI.md` (11 Eylül 2026) | Tamamlandı (tarihsel) |
 
 Commit komutu dosyalarındaki `Claude outputs\f13-ara`, `Claude outputs\f14` yolları eski yerdir;
