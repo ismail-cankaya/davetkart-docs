@@ -139,7 +139,7 @@ olduğu için düzeltme orayı da kapsar; İsmail'in elle bakması README'de.
 
 | # | Gözlem | Etki | Öneri |
 |---|---|---|---|
-| G1 | `/preview/:id` rotasında `errorElement` yok (`routes.tsx`); diğer tam ekran rotaların var | Önizleme sayfası çökerse React Router'ın varsayılan İngilizce hata ekranı | `RouteError scope="guest"` eklemek (küçük; İsmail'in onayıyla) |
+| G1 | `/preview/:id` rotasında `errorElement` yok (`routes.tsx`); diğer tam ekran rotaların var | Önizleme sayfası çökerse React Router'ın varsayılan İngilizce hata ekranı ✅ **30.5'te düzeltildi** (İsmail: "G1'i de ekle"): `/invite/:id` ile yolsuz ortak ebeveyn, tek `RouteError scope="guest"`. Ayrı `errorElement` misafir paketini 15 bayt aşıyordu (K237); ortak ebeveyn +13 bayt, misafir 799 989 / 800 000. `verify:render` önce kırmızı (ham hata ekranı + ileti), sonra yeşil |
 | G2 | `http://192.168.x.x` güvenli bağlam değil: `navigator.clipboard` yok | Yerelde telefondan "Bağlantıyı kopyala" uyarı verir; canlı `https`, etkilenmez | Gerek yok (yalnızca yerel) |
 | G3 | Faz 29'un "Koşmadı" listesindeki "gerçek telefonda QR okutma" hâlâ koşmadı | F30-02 sonrası mümkün | README "İsmail'in elle bakacakları" |
 

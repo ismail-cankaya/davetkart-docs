@@ -2,6 +2,11 @@
 
 Bu deponun kendi değişiklikleri. En yeni üstte.
 
+## 2026-11-30 — Faz 30.5 ve onaylar (`docs/2026-11-29-faz-30-bug-fixes`)
+
+- [`phases/faz-30/README.md`](phases/faz-30/README.md): 30.5 (G1, `/preview/:id` misafir hata sınırı), İsmail'in "Yukarıdaki hatalar çözündü" bildirimi, K278 onayı; `FAZ-30-ANALIZ.md` §4 G1 satırı; `phases/README.md` Faz 30 satırı.
+- K278 durumu "İsmail'in kararı": [`EK-FAZ-30`](decisions/addenda/PHP-LARAVEL-SETUP-EK-FAZ-30.md), [`DECISION-INDEX.md`](decisions/DECISION-INDEX.md).
+
 ## 2026-11-30 — Faz 30: v2.1 hata analizi ve düzeltmeleri (`docs/2026-11-29-faz-30-bug-fixes`)
 
 - Dal `claude/cool-hamilton-q2dnft`'ten (Faz 27–29 kayıtları).
