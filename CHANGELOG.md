@@ -2,6 +2,12 @@
 
 Bu deponun kendi değişiklikleri. En yeni üstte.
 
+## 2026-12-02 — Faz 31 planı: v2.2 davetiye özellikleri (`docs/2026-12-02-faz-31-v2.2`)
+
+- Dal `docs/2026-11-29-faz-30-bug-fixes`'ten.
+- Yeni [`phases/faz-31/`](phases/faz-31/README.md): onaylı [`FAZ-31-PLAN.md`](phases/faz-31/FAZ-31-PLAN.md) (salon/düğün özellikleri, serbest menü, çoklu etkinlik, SSS, iletişim, konaklama, takvime ekle, Google Maps) ve takip; `phases/README.md` satırları.
+- Kararlar K279–K283: yeni [`EK-FAZ-31`](decisions/addenda/PHP-LARAVEL-SETUP-EK-FAZ-31.md), [`DECISION-INDEX.md`](decisions/DECISION-INDEX.md) (sıradaki K284, K271 notu), `decisions/README.md` satırı.
+
 ## 2026-11-30 — Faz 30.5 ve onaylar (`docs/2026-11-29-faz-30-bug-fixes`)
 
 - [`phases/faz-30/README.md`](phases/faz-30/README.md): 30.5 (G1, `/preview/:id` misafir hata sınırı), İsmail'in "Yukarıdaki hatalar çözündü" bildirimi, K278 onayı; `FAZ-30-ANALIZ.md` §4 G1 satırı; `phases/README.md` Faz 30 satırı.
