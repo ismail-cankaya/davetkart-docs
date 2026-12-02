@@ -2,6 +2,10 @@
 
 Bu deponun kendi değişiklikleri. En yeni üstte.
 
+## 2026-12-02 — Faz 31.8–31.9: harita ve kapanış (`docs/2026-12-02-faz-31-v2.2`)
+
+- [`phases/faz-31/README.md`](phases/faz-31/README.md): 31.8 (Google Haritalar, K283) ve 31.9 commit'leri, kapılar (be 1448/1448, e2e 18/18), koşmayanlar, İsmail'in Google Cloud ve sunucu adımları.
+
 ## 2026-12-02 — Faz 31.1–31.7 bitti (`docs/2026-12-02-faz-31-v2.2`)
 
 - [`phases/faz-31/README.md`](phases/faz-31/README.md): 31.1–31.7 commit'leri, kapı sonuçları, 31.3–31.7'nin tek commit gerekçesi.
