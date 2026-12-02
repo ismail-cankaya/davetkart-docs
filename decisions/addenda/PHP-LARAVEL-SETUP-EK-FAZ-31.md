@@ -15,6 +15,7 @@
 | **K281** | **Hazır seçenek = anahtar, kullanıcı öğesi = etiket:** salon/düğün özelliklerinde öğe `{key}` ya da `{label}` (+ `note`); anahtarların metni frontend `invitationText` dosyalarında. Backend anahtar listesini bilmez, yalnızca biçim ve uzunluk doğrular | Hazır seçenekler dile göre çevrilir, kullanıcı kendi özelliğini serbestçe ekler; yeni hazır seçenek backend değişikliği istemez | geçerli · plan onayıyla |
 | **K282** | **Yeni bölümler ücretsiz:** `module_tiers` ve `contracts/plan-rules.json` değişmez | İsmail: "Hepsi ücretsiz" | geçerli · İsmail'in kararı |
 | **K283** | **Harita Google Maps:** düzenlemede Maps JS + Places (New) arama, tıkla/sürükle işaretçi; misafirde Maps Embed iframe + "Yol tarifi". Anahtar `VITE_GOOGLE_MAPS_API_KEY` (referrer kısıtlı); anahtar yoksa link yapıştırma yolu. Konum `venue_address`, `venue_lat`, `venue_lng`, `venue_place_id`; `map_url` geriye uyum için üretilir | OSM iframe tık almıyor, arama yok (Faz 31 ölçümü); İsmail: "google haritalar kullanabiliriz" | geçerli · İsmail'in kararı · uygulama 31.8 |
+| **K284** | **Misafir sayfası paket bütçesi 800 → 810 kB** (`scripts/verify-bundle.ts`, şablon hariç). Yeni bölümler tembel parçada; ölçüm 800.9 kB | Yedi bölümün bayrak modülü ve takvim düğmeleri ilk yüke ~1 kB ekledi; temizleyici tembel yüklendikten sonra 800.6 kB kaldı. İsmail: "Bütçeyi 810 kB yap" | geçerli · İsmail'in kararı |
 
 **Eski kararlarla ilişki:**
 

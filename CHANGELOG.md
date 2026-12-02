@@ -2,6 +2,11 @@
 
 Bu deponun kendi değişiklikleri. En yeni üstte.
 
+## 2026-12-02 — Faz 31.1–31.7 bitti (`docs/2026-12-02-faz-31-v2.2`)
+
+- [`phases/faz-31/README.md`](phases/faz-31/README.md): 31.1–31.7 commit'leri, kapı sonuçları, 31.3–31.7'nin tek commit gerekçesi.
+- K284 (misafir paket bütçesi 810 kB): [`EK-FAZ-31`](decisions/addenda/PHP-LARAVEL-SETUP-EK-FAZ-31.md), [`DECISION-INDEX.md`](decisions/DECISION-INDEX.md) (sıradaki K285).
+
 ## 2026-12-02 — Faz 31 planı: v2.2 davetiye özellikleri (`docs/2026-12-02-faz-31-v2.2`)
 
 - Dal `docs/2026-11-29-faz-30-bug-fixes`'ten.
