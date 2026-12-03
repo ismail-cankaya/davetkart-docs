@@ -22,6 +22,7 @@ indeks ve bu depodaki ekler durur.
 | [`addenda/PHP-LARAVEL-SETUP-EK-FAZ-27.md`](addenda/PHP-LARAVEL-SETUP-EK-FAZ-27.md) | Faz 27–29 (v2.1 Önizleme ve Tasarım Stüdyosu): K318–K329 (K300–K329 aralığının kalanı) | Plan onaylandı · ana dosyaya işlenmedi |
 | [`addenda/PHP-LARAVEL-SETUP-EK-FAZ-30.md`](addenda/PHP-LARAVEL-SETUP-EK-FAZ-30.md) | Faz 30 (v2.1 hata düzeltmeleri): 30.2 → K277 · 30.4 → K278 | Sürüyor · ana dosyaya işlenmedi |
 | [`addenda/PHP-LARAVEL-SETUP-EK-FAZ-31.md`](addenda/PHP-LARAVEL-SETUP-EK-FAZ-31.md) | Faz 31 (v2.2 davetiye özellikleri ve harita): K279–K283 | Sürüyor · ana dosyaya işlenmedi |
+| [`addenda/PHP-LARAVEL-SETUP-EK-FAZ-32.md`](addenda/PHP-LARAVEL-SETUP-EK-FAZ-32.md) | Faz 32 (tasarım kapakları): K285–K286 | Sürüyor · ana dosyaya işlenmedi |
 
 Faz 10'un kararları (K87–K106) [`../phases/faz-10/FAZ-10-PLANI.md`](../phases/faz-10/FAZ-10-PLANI.md) §2'de; `EK-FAZ-10` hiç
 yazılmadı. Eski backend `claude/` yolları: [`_restructure/2026-11-backend-claude-map.md`](../_restructure/2026-11-backend-claude-map.md).

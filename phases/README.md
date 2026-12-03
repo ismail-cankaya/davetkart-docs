@@ -33,6 +33,7 @@ Durum sütunu backend `docs/rehber/fazlar/README.md`'den alındı (orada yazan t
 | 30 | v2.1 hata düzeltmeleri: Paylaş / "Telefonda aç" QR hatası (eksik paket + hata sınırı), QR adresi telefondan açılsın (K277), telefonda stüdyo tuvali titremesi (kaydırma çubuğu–ölçü döngüsü), `predev` bağımlılık denetimi (K278), `/preview/:id` hata sınırı (G1) | 🔄 sürüyor (29–30 Kasım 2026) · 30.1–30.5 commit'lendi · `npm run check` 0, e2e 17/17 · gerçek telefonda doğrulandı · İsmail: üç hata çözüldü | frontend `faz-30-v2.1-fixes` (`faz-29-v2.1-share`'den) · docs `docs/2026-11-29-faz-30-bug-fixes` | [`faz-30/`](faz-30/README.md) | — |
 | [`faz-31/`](faz-31/) | `FAZ-31-PLAN.md` (onaylı plan), takip tablosu (`README.md`) | Kod bitti, push yok |
 | 31 | v2.2 davetiye özellikleri: salon ve düğün özellikleri (hazır + kendi özelliğin), serbest yemek menüsü, çoklu etkinlik, SSS, iletişim, konaklama, takvime ekle, Google Maps konum seçici (K279–K284) | ✅ kod bitti (2 Aralık 2026) · push yok · Google anahtarı İsmail'de | fe/be `faz-31-v2.2-features` (`main`'den) · docs `docs/2026-12-02-faz-31-v2.2` | [`faz-31/`](faz-31/README.md) | — |
+| 32 | Tasarım kapakları "Kesit Paneli": her tasarıma canlı render'dan kare kapak (hero + geri sayım / program+mekân / LCV + palet), kategori kartları 1:1 (K285–K286) | 🔄 sürüyor (3 Aralık 2026) | frontend `faz-32-kapaklar` (`faz-31-v2.2-features`'tan) · docs `docs/2026-12-03-faz-32-kapaklar` | [`faz-32/`](faz-32/README.md) | — |
 
 ## Klasörler
 
@@ -58,6 +59,7 @@ Durum sütunu backend `docs/rehber/fazlar/README.md`'den alındı (orada yazan t
 | [`faz-28/`](faz-28/) | Takip tablosu (`README.md`): Tasarım Stüdyosu arayüzü | Kod tamam · birleştirme bekliyor |
 | [`faz-29/`](faz-29/) | Takip tablosu (`README.md`): önizleme, paylaşım, "telefonda aç" | Kod tamam · birleştirme bekliyor |
 | [`faz-30/`](faz-30/) | `FAZ-30-ANALIZ.md` (bildirilen hataların kök neden analizi, kanıt, yöntem), takip tablosu (`README.md`) | Sürüyor |
+| [`faz-32/`](faz-32/) | `FAZ-32-PLAN.md` (onaylı plan, kapak tasarımı ve aile bazında fikirler), takip tablosu (`README.md`) | Sürüyor |
 | [`frontend-catch-up/`](frontend-catch-up/) | `FRONTEND-YAKALAMA-PLANI.md` (11 Eylül 2026) | Tamamlandı (tarihsel) |
 
 Commit komutu dosyalarındaki `Claude outputs\f13-ara`, `Claude outputs\f14` yolları eski yerdir;

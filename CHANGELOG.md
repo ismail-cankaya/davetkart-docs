@@ -2,6 +2,11 @@
 
 Bu deponun kendi değişiklikleri. En yeni üstte.
 
+## 2026-12-03 — Faz 32 planı: tasarım kapakları (`docs/2026-12-03-faz-32-kapaklar`)
+
+- [`phases/faz-32/`](phases/faz-32/README.md): onaylı plan (`FAZ-32-PLAN.md`) ve takip tablosu; [`phases/README.md`](phases/README.md) satırları.
+- K285–K286: [`EK-FAZ-32`](decisions/addenda/PHP-LARAVEL-SETUP-EK-FAZ-32.md), [`DECISION-INDEX.md`](decisions/DECISION-INDEX.md) (sıradaki K287).
+
 ## 2026-12-02 — Faz 31.8–31.9: harita ve kapanış (`docs/2026-12-02-faz-31-v2.2`)
 
 - [`phases/faz-31/README.md`](phases/faz-31/README.md): 31.8 (Google Haritalar, K283) ve 31.9 commit'leri, kapılar (be 1448/1448, e2e 18/18), koşmayanlar, İsmail'in Google Cloud ve sunucu adımları.
