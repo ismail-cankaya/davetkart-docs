@@ -10,7 +10,7 @@
 > **Faz 19 paralel hatları (19.90, 24 Kasım):** K182 ve hat kararları `phases/faz-19/kayit/`'tan buraya işlendi;
 > bekleyen aralık kaldırıldı (K253). K193–K219 (Hat A) ve K238–K249 (Hat B) ayrılmıştı, kullanılmadı; K233–K237 Hat B'nin ortak düzeltmesinde.
 
-**Sıradaki boş numara: K287** · Faz 24–29 aralığı K300–K329 **doldu** (K318–K329 Faz 27–29)
+**Sıradaki boş numara: K288** · Faz 24–29 aralığı K300–K329 **doldu** (K318–K329 Faz 27–29)
 
 | K# | Başlık | Faz | Durum | Kaynak |
 |---|---|---|---|---|
@@ -260,8 +260,9 @@
 | **K282** | Faz 31 bölümleri ücretsiz; `module_tiers` / `plan-rules.json` değişmez | Faz 31 (2 Ara) | geçerli · İsmail'in kararı | [`addenda/PHP-LARAVEL-SETUP-EK-FAZ-31.md`](addenda/PHP-LARAVEL-SETUP-EK-FAZ-31.md) |
 | **K283** | Harita Google Maps (Places arama, tıkla/sürükle; misafirde Embed + yol tarifi); konum `venue_address/lat/lng/place_id`; anahtarsız ortamda link yapıştırma | Faz 31 (2 Ara) | geçerli · İsmail'in kararı · uygulama 31.8 | [`addenda/PHP-LARAVEL-SETUP-EK-FAZ-31.md`](addenda/PHP-LARAVEL-SETUP-EK-FAZ-31.md) |
 | **K284** | Misafir sayfası paket bütçesi 800 → 810 kB (şablon hariç; ölçüm 800.9 kB) | Faz 31 (2 Ara) | geçerli · İsmail'in kararı | [`addenda/PHP-LARAVEL-SETUP-EK-FAZ-31.md`](addenda/PHP-LARAVEL-SETUP-EK-FAZ-31.md) |
-| **K285** | Tasarım kapağı "Kesit Paneli": canlı render'dan 720×720 WebP (hero + geri sayım / program+mekân / LCV kesitleri + palet şeridi), `public/images/kapaklar/`; paylaşılan 4 tasarım kategori başına; dal `faz-32-kapaklar` | Faz 32 (3 Ara) | geçerli · plan onayıyla | [`addenda/PHP-LARAVEL-SETUP-EK-FAZ-32.md`](addenda/PHP-LARAVEL-SETUP-EK-FAZ-32.md) |
+| **K285** | Tasarım kapağı "Kesit Paneli": canlı render'dan 720×720 WebP (hero + geri sayım / program+mekân / LCV kesitleri + palet şeridi), `public/images/kapaklar/`; paylaşılan 4 tasarım kategori başına; dal `faz-32-kapaklar` | Faz 32 (3 Ara) | geçerli, düzeni K287 ile değişti · plan onayıyla | [`addenda/PHP-LARAVEL-SETUP-EK-FAZ-32.md`](addenda/PHP-LARAVEL-SETUP-EK-FAZ-32.md) |
 | **K286** | Kategori sayfası (sihirbaz `ThemeStep`) tasarım kartları 1:1; stüdyo ve ana sayfa kartları değişmez | Faz 32 (3 Ara) | geçerli · İsmail'in kararı | [`addenda/PHP-LARAVEL-SETUP-EK-FAZ-32.md`](addenda/PHP-LARAVEL-SETUP-EK-FAZ-32.md) |
+| **K287** | Kapakta yalnızca hero (isimlerin olduğu ilk ekran) ortada tek panel; K285'in kesitleri ve palet şeridi kalkar | Faz 32 (4 Ara) | geçerli · İsmail'in kararı | [`addenda/PHP-LARAVEL-SETUP-EK-FAZ-32.md`](addenda/PHP-LARAVEL-SETUP-EK-FAZ-32.md) |
 | **K300** | Tasarım kilitli, metin serbest: editör metin ve bölüm düzenler; font/renk/yerleşim yok | Faz 24 (28 Kas) | geçerli | [`addenda/PHP-LARAVEL-SETUP-EK-FAZ-24.md`](addenda/PHP-LARAVEL-SETUP-EK-FAZ-24.md) |
 | **K301** | Sabit metinler anahtarla; düzenlenebilir anahtar sözleşmesi `text-slots.json` frontend'de üretilir, backend'e aynen kopyalanır | Faz 24.3 (28 Kas) | geçerli | [`addenda/PHP-LARAVEL-SETUP-EK-FAZ-24.md`](addenda/PHP-LARAVEL-SETUP-EK-FAZ-24.md) |
 | **K302** | Çok dilli altyapı yalnızca `tr`: `tr.json` varsayılanları, `invitations.locale`; davetiye dili arayüzden bağımsız; diğer diller v2.1 | Faz 24 (28 Kas) | geçerli | [`addenda/PHP-LARAVEL-SETUP-EK-FAZ-24.md`](addenda/PHP-LARAVEL-SETUP-EK-FAZ-24.md) |
@@ -300,6 +301,7 @@
   ayrılmış aralığından alındı (Hat A K260+'ı eşzamanlı kullanırken çakışmasın diye). Başka eksik yok (`--check` denetler).
 - Çakışma: backend `docs/07` §8'deki ikinci **K18** (Pest/PHPUnit) orada **K24** olarak düzeltilmiş (`docs/07:958`). Bu depoda çakışma yok.
 - **K300–K329 Faz 24–26'ya ayrıldı** (28 Kasım 2026, İsmail: "çakışma olmasın"): K300–K317 kullanıldı; K318–K329 Faz 27–29'a verildi (28 Kasım 2026, v2.1), aralık doldu. Sıradan numaralama (K277…) Faz 22/23 için sürer; K278–K299 sırayla dolar.
+- **K287 Faz 32'ye verildi** (4 Aralık 2026, kapakta yalnızca hero): bütün dallarda boştu; sıradaki K288.
 - **K285–K286 Faz 32'ye verildi** (3 Aralık 2026, tasarım kapakları): bütün dallarda boştu; sıradaki K287.
 - **K279–K284 Faz 31'e verildi** (2 Aralık 2026, v2.2): bütün dallarda K279 boştu; K284 aynı gün (paket bütçesi); sıradaki K285.
 - ⚠️ **K277–K278 Faz 30'a verildi** (29 Kasım 2026): yerel ve uzak bütün dallarda K277–K299 boştu. Faz 22/23 sıradaki boş numaradan (K279) sürer; başka bir dalda K277/K278 kullanıldıysa numara İsmail'in.

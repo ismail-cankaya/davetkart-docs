@@ -2,6 +2,11 @@
 
 Bu deponun kendi değişiklikleri. En yeni üstte.
 
+## 2026-12-04 — Faz 32: kapakta yalnızca hero, faz kapanışı (`docs/2026-12-03-faz-32-kapaklar`)
+
+- K287: kapak düzeni değişti; kesitler ve palet şeridi kalktı, yalnızca hero kalır. [`EK-FAZ-32`](decisions/addenda/PHP-LARAVEL-SETUP-EK-FAZ-32.md), [`DECISION-INDEX.md`](decisions/DECISION-INDEX.md) (sıradaki K288); plan ve takip notu.
+- [`phases/faz-32/README.md`](phases/faz-32/README.md): adımlar, frontend commit'leri (`f6e20ea`…`1e724a8`), pilot onayı ve kapılar; faz kodu bitti.
+
 ## 2026-12-03 — Faz 32 planı: tasarım kapakları (`docs/2026-12-03-faz-32-kapaklar`)
 
 - [`phases/faz-32/`](phases/faz-32/README.md): onaylı plan (`FAZ-32-PLAN.md`) ve takip tablosu; [`phases/README.md`](phases/README.md) satırları.

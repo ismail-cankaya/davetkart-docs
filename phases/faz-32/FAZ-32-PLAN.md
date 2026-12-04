@@ -1,5 +1,8 @@
 # Faz 32 — Tasarım kapakları: "Kesit Paneli" (Plan)
 
+> **4 Aralık 2026 (K287):** kapak düzeni değişti; kapakta yalnızca hero ekranı kalır, kesitler ve palet şeridi
+> kalktı. Bu plandaki kesit ve şerit anlatımları tarihsel kayıttır.
+
 > **Durum:** ✅ Plan onaylandı (İsmail, 3 Aralık 2026) · takip [`README.md`](README.md).
 > **Kararlar:** K285–K286 ([`EK-FAZ-32`](../../decisions/addenda/PHP-LARAVEL-SETUP-EK-FAZ-32.md)).
 
